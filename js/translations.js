@@ -232,7 +232,16 @@ window.TRANSLATIONS = {
     "hhep.d4a": "M'agrada reflexionar i tenir temps per a mi.",
     "hhep.d4b": "Penso en els meus objectius i en què puc fer avui mateix per aconseguir-los.",
     "hhep.d4c": "De tant en tant surto a passejar.",
-    "contact.body": "Aviat hi afegiré les meves dades de contacte."
+    "contact.body": "Vols parlar amb mi per una pràctica, un projecte o qualsevol dubte? Escriu-me o truca'm, et respondré tan aviat com pugui.",
+    "contact.mailT": "Correu electrònic",
+    "contact.phoneT": "Telèfon",
+    "contact.waT": "WhatsApp",
+    "contact.wa": "Envia'm un missatge",
+    "contact.whereT": "On sóc",
+    "contact.where": "Blanes (Girona), Espanya",
+    "contact.ghT": "GitHub",
+    "contact.cta": "Escriu-me un correu",
+    "contact.cv": "Descarrega el meu CV"
   },
 
   en: {
@@ -460,7 +469,16 @@ window.TRANSLATIONS = {
     "hhep.d4a": "I like to reflect and have time for myself.",
     "hhep.d4b": "I think about my goals and what I can do today to achieve them.",
     "hhep.d4c": "Every now and then I go for a walk.",
-    "contact.body": "My contact details are coming soon."
+    "contact.body": "Want to talk to me about an internship, a project or anything else? Write to me or call me and I'll get back to you as soon as I can.",
+    "contact.mailT": "Email",
+    "contact.phoneT": "Phone",
+    "contact.waT": "WhatsApp",
+    "contact.wa": "Send me a message",
+    "contact.whereT": "Where I am",
+    "contact.where": "Blanes (Girona), Spain",
+    "contact.ghT": "GitHub",
+    "contact.cta": "Send me an email",
+    "contact.cv": "Download my CV"
   },
 
   es: {
@@ -688,6 +706,15 @@ window.TRANSLATIONS = {
     "hhep.d4a": "Me gusta reflexionar y tener tiempo para mí.",
     "hhep.d4b": "Pienso en mis objetivos y en qué puedo hacer hoy mismo para conseguirlos.",
     "hhep.d4c": "De vez en cuando salgo a pasear.",
-    "contact.body": "Pronto añadiré aquí mis datos de contacto."
+    "contact.body": "¿Quieres hablar conmigo por unas prácticas, un proyecto o cualquier duda? Escríbeme o llámame y te responderé lo antes posible.",
+    "contact.mailT": "Correo electrónico",
+    "contact.phoneT": "Teléfono",
+    "contact.waT": "WhatsApp",
+    "contact.wa": "Envíame un mensaje",
+    "contact.whereT": "Dónde estoy",
+    "contact.where": "Blanes (Girona), España",
+    "contact.ghT": "GitHub",
+    "contact.cta": "Escríbeme un correo",
+    "contact.cv": "Descarga mi CV"
   }
 };
