@@ -40,3 +40,14 @@
 .habit__quote { margin: 0.2rem 0; }
 .habit__quote figcaption { margin-top: 0.35rem; padding-left: 1rem; font-size: 0.88rem; opacity: 0.75; }
 .habit__quote figcaption::before { content: "— "; }
+
+/* Hábito 7: las cuatro dimensiones */
+.habit__dims { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.6rem; margin: 0.2rem 0 0; padding: 0; list-style: none; }
+.habit__dim { padding: 0.75rem 0.85rem; border-radius: 0.7rem; border-left: 4px solid var(--dim); background: color-mix(in srgb, var(--dim) 12%, transparent); }
+.habit__dim--body { --dim: #f08a5d; }
+.habit__dim--heart { --dim: #f08ac6; }
+.habit__dim--mind { --dim: #6fb8f0; }
+.habit__dim--soul { --dim: #b79bff; }
+.habit__dim h4 { margin: 0 0 0.35rem; font-size: 1rem; }
+.habit__dim ul { display: grid; gap: 0.3rem; margin: 0; padding-left: 1.1rem; }
+.habit__dim li { font-size: 0.92rem; line-height: 1.45; }
